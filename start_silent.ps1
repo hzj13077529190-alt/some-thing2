@@ -1,0 +1,2 @@
+Start-Process -WindowStyle Hidden -FilePath "cmd.exe" -ArgumentList "/c cd /d C:\Users\Administrator\Desktop\PileTest && .venv\Scripts\activate && python -c `"import subprocess; subprocess.Popen(['streamlit', 'run', 'main.py'], creationflags=0x08000000)`""
+Start-Process "http://localhost:8501"
